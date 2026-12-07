@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "DeepSeek Steam Style Splash",
-    "description": "Plays the full-screen DeepSeek Harness startup animation once the app has loaded: a ring and two paddles, a bouncing blue ball that shoots through the ring, then an orca over a typewritten title. Press any key or click to skip; both the natural end and a skip fade out over fadeMs (default 350 ms) before unmounting. Colors follow the light or dark theme (set followTheme to false to force dark), and the overlay covers other startup surfaces. When a package listed in conflicts is installed and enabled, the splash suspends itself instead of covering that plugin's screen.",
+    "description": "Plays a full-screen startup animation once DeepSeek Harness has loaded, recreating Steam Big Picture Mode: a ring and two paddles, a bouncing blue ball that shoots through the ring, then an orca over a typewritten title. Press any key or click to skip; both the natural end and a skip fade out over fadeMs (default 350 ms) before unmounting. Colors follow the light or dark theme (set followTheme to false to force dark), and the overlay covers other startup surfaces. When a package listed in conflicts is installed and enabled, the splash suspends itself instead of covering that plugin's screen.",
     "detail": "docs/DETAIL.md"
   }
 }

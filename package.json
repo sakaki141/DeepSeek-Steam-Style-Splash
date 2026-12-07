@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Full-screen Steam-style startup animation for DeepSeek Harness: ring and paddles, ping-pong ball, orca, and typewritten title.",
+  "description": "Full-screen startup animation for DeepSeek Harness, recreating Steam Big Picture Mode: ring and paddles, ping-pong ball, orca, and typewritten title.",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -29,6 +29,6 @@
     }
   },
   "engines": {
-    "dsh": "0.2.2-rc.5"
+    "dsh": ">=0.2.2-rc.5"
   }
 }

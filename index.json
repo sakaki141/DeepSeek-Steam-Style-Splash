@@ -1,7 +1,7 @@
 {
   "format": 1,
   "title": { "en": "DeepSeek Steam Style Splash", "zh": "DeepSeek Steam 风格启动画面" },
-  "description": { "en": "Full-screen Steam-style startup animation for DeepSeek Harness." },
+  "description": { "en": "Full-screen startup animation for DeepSeek Harness, recreating Steam Big Picture Mode." },
   "metadata": {
     "categories": {
       "appearance": { "title": { "en": "Appearance", "zh": "外观" } }
@@ -14,8 +14,8 @@
       "name": "deepseek-steam-style-splash",
       "title": { "en": "DeepSeek Steam Style Splash", "zh": "DeepSeek Steam 风格启动画面" },
       "description": {
-        "en": "Plays the full-screen DeepSeek Harness startup animation once the app has loaded: ring and paddles, a bouncing blue ball, an orca, and a typewritten title. Any key or click skips; colors follow the theme.",
-        "zh": "应用加载完成后播放全屏 DeepSeek Harness 开场动画：圆环与球拍、乒乓蓝球穿环、虎鲸与打字机标题。任意键或点击即可跳过，配色跟随主题。"
+        "en": "Plays a full-screen startup animation once DeepSeek Harness has loaded, recreating Steam Big Picture Mode: ring and paddles, a bouncing blue ball, an orca, and a typewritten title. Any key or click skips; colors follow the theme.",
+        "zh": "应用加载完成后播放全屏启动动画，复刻 Steam 大屏幕模式：圆环与球拍、乒乓蓝球穿环、虎鲸与打字机标题。任意键或点击即可跳过，配色跟随主题。"
       },
       "icon": "icon.svg",
       "author": "sakaki141",
@@ -36,7 +36,7 @@
             "url": "https://github.com/sakaki141/DeepSeek-Steam-Style-Splash",
             "commit": "03743302bd1bea658e81c89a757353dfc34a4d09"
           },
-          "engines": { "dsh": "0.2.2-rc.5" }
+          "engines": { "dsh": ">=0.2.2-rc.5" }
         }
       ]
     }

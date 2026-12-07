@@ -1,12 +1,12 @@
 # DeepSeek Steam Style Splash
 
-为 [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness)（DSH）提供 **Steam 风格的全屏启动画面**，完整还原官方开场动画：圆环与球拍、乒乓弹跳的蓝球穿环而入，最后定格为虎鲸与打字机标题。
+为 [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness)（DSH）提供 **复刻 Steam 大屏幕模式（Big Picture Mode）的全屏启动画面**：圆环与球拍、乒乓弹跳的蓝球穿环而入，最后定格为虎鲸与打字机标题。
 
 > 预览图见 [`docs/preview.svg`](docs/preview.svg)（圆环 → 穿环 → 虎鲸 三段式）。
 
 ## 特性
 
-- **完整还原官方动画**：7 秒时间轴、虎鲸/圆环/镂空三组轮廓坐标、内嵌打字机字体，逐字节取自 DSH 官方启动资源。
+- **复刻 Steam 大屏幕模式启动动画**：还原 Steam Big Picture Mode 的开场动画（圆环、乒乓蓝球、打字机标题）。
 - **任意键 / 点击跳过**：按任意键（修饰键除外）或点击画面即跳过；自然播完与跳过都按 `fadeMs` 渐出后卸载。
 - **主题跟随**：深色（黑底白字）与浅色（白底黑字）两档自动跟随 DSH 主题，可用 `followTheme=false` 强制深色。
 - **盖住启动 spinner**：通过官方 `webserver/index-inject` 通道，在 React 首帧之前铺满静态覆盖层，遮住初始化转圈。
@@ -69,7 +69,7 @@ dsh plugin --profile desktop add ./deepseek-splash
 
 ## 兼容性
 
-当前 `package.json` 的 `engines.dsh` 精确锁定 `0.2.2-rc.5`，只有该版本能安装。若要覆盖更多 DSH 版本，请把 `package.json` 与 `index.json` 中的 `engines.dsh` 改为范围（如 `>=0.2.2-rc.5 <0.3.0`）。
+`engines.dsh` 声明为 `>=0.2.2-rc.5`：低于该版本的 DSH 会直接拒绝安装/启用（版本不兼容时不启用），更高版本（含后续 minor/major 更新）允许加载；若将来确认某个新版本确实不兼容，再收紧范围即可。
 
 ## 仓库结构
 
@@ -88,4 +88,4 @@ dsh plugin --profile desktop add ./deepseek-splash
 
 [MIT](LICENSE)
 
-> 动画数据与内嵌字体提取自 DeepSeek Harness 官方启动资源，版权归其所有者；本插件代码以 MIT 授权。
+> 动画复刻自 Steam 大屏幕模式（Big Picture Mode）的启动动画，图标取自 DeepSeek 官方；本插件代码以 MIT 授权。
