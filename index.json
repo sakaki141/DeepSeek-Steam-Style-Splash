@@ -34,7 +34,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/sakaki141/DeepSeek-Steam-Style-Splash",
-            "commit": "03743302bd1bea658e81c89a757353dfc34a4d09"
+            "commit": "5cb3c209443685ba868842faefeb96f13230f922"
           },
           "engines": { "dsh": ">=0.2.2-rc.5" }
         }
