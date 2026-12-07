@@ -1,0 +1,8 @@
+# deepseek-splash bundle patch
+#
+# Inserts the plugin's single Host row. The Client half is declared by
+# package.json `dsh.client` and loaded by client-modules from the same entry.
+- insert:
+    - id: deepseek-splash
+      name: 'deepseek-steam-style-splash'
+      config: {}

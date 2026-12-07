@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Internal working notes (not part of the published plugin)
+deepseek-splash-计划书.md
+deepseek-splash-交接文档.md
