@@ -30,11 +30,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1796654234,
+          "publishTimestamp": 1796743287,
           "source": {
             "type": "git",
             "url": "https://github.com/sakaki141/DeepSeek-Steam-Style-Splash",
-            "commit": "5cb3c209443685ba868842faefeb96f13230f922"
+            "commit": "00514c95066b6b599db6c33d84baf0cb6b1a77b2"
           },
           "engines": { "dsh": ">=0.2.2-rc.5" }
         }
