@@ -2,7 +2,7 @@
 
 为 [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness)（DSH）提供 **复刻 Steam 大屏幕模式（Big Picture Mode）的全屏启动画面**：圆环与球拍、乒乓弹跳的蓝球穿环而入，最后定格为虎鲸与打字机标题。
 
-> 预览图见 [`docs/preview.svg`](docs/preview.svg)（圆环 → 穿环 → 虎鲸 三段式）。
+> 预览动图见 [`docs/preview.webp`](docs/preview.webp)（真实动画 960×450 逐帧渲染，循环播放）。
 
 ## 特性
 
